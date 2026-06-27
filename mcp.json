@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "awslabs.aws-api-mcp-server": {
+      "command": "uvx",
+      "args": [
+        "awslabs.aws-api-mcp-server@latest"
+      ],
+      "env": {
+        "AWS_API_MCP_PROFILE_NAME": "default",
+        "AWS_REGION": "ap-south-1",
+        "READ_OPERATIONS_ONLY": "true"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "call_aws",
+        "suggest_aws_commands"
+      ]
+    }
+  }
+}
